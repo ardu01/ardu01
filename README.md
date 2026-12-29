@@ -14,7 +14,7 @@
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=py,ts,js,html,css,cpp,powershell,windows,linux,git,github,vscode&perline=12" alt="Tech stack" />
+    <img src="https://skillicons.dev/icons?i=py,ts,js,react,html,css,cpp,powershell,arduino,raspberrypi,windows,linux,git,github&perline=14" alt="Tech stack" />
   </a>
 </p>
 
