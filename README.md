@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://ardu01.github.io/proyectos/">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3500&pause=800&color=2F81F7&center=true&vCenter=true&width=640&lines=Hi%2C+I'm+Miguel+%E2%80%94+ardu01;AI+agents+%C2%B7+operating+systems+%C2%B7+dev+tools;Turning+ambitious+ideas+into+real+software" alt="Hi, I'm Miguel" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3500&pause=800&color=2F81F7&center=true&vCenter=true&width=640&lines=Hi%2C+I'm+ARDU;AI+agents+%C2%B7+operating+systems+%C2%B7+dev+tools;Turning+ambitious+ideas+into+real+software" alt="Hi, I'm ARDU" />
   </a>
 </p>
 
